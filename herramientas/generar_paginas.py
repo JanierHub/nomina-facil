@@ -2,7 +2,7 @@
 import json, os
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DOMINIO = "https://nomina-facil.vercel.app"   # cambiar cuando tengas dominio propio
+DOMINIO = "https://nomina-facil-psi.vercel.app"   # cambiar cuando tengas dominio propio
 CORREO = "janierfarid@gmail.com"              # cambiar por tu correo real
 ACTUALIZADO = "5 de diciembre de 2026"
 NAV = [("liquidacion/", "Liquidación"), ("prima/", "Prima"), ("cesantias/", "Cesantías"), ("horas-extra/", "Horas extra"), ("vacaciones/", "Vacaciones")]
@@ -31,7 +31,7 @@ def pagina(ruta, titulo, descripcion, cuerpo, scripts="", jsonld=None, activa=No
 <meta name="theme-color" content="#0f5c4a">
 <link rel="icon" href="{pre}favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="{pre}css/styles.css">
-<!-- Cuando AdSense apruebe el sitio, pega aquí su etiqueta <script async src="https://pagead2.googlesyndication.com/..."> -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6552617333444528" crossorigin="anonymous"></script>
 {ld}
 </head>
 <body>

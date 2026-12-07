@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://nomina-facil.vercel.app/sitemap.xml
+Sitemap: https://nomina-facil-psi.vercel.app/sitemap.xml

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadora de prima de servicios 2026 Colombia · Junio y diciembre</title>
+<meta name="description" content="Calcula tu prima de servicios de junio o diciembre de 2026 en Colombia, completa o proporcional, con salario mínimo $1.750.905 y auxilio de transporte.">
+<link rel="canonical" href="https://nomina-facil.vercel.app/prima/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Calculadora de prima de servicios 2026 Colombia · Junio y diciembre">
+<meta property="og:description" content="Calcula tu prima de servicios de junio o diciembre de 2026 en Colombia, completa o proporcional, con salario mínimo $1.750.905 y auxilio de transporte.">
+<meta property="og:url" content="https://nomina-facil.vercel.app/prima/">
+<meta property="og:locale" content="es_CO">
+<meta name="theme-color" content="#0f5c4a">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/styles.css">
+<!-- Cuando AdSense apruebe el sitio, pega aquí su etiqueta <script async src="https://pagead2.googlesyndication.com/..."> -->
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuándo deben pagarme la prima de diciembre?", "acceptedAnswer": {"@type": "Answer", "text": "A más tardar el 20 de diciembre. La de mitad de año se paga a más tardar el 30 de junio."}}, {"@type": "Question", "name": "¿Me pagan prima si llevo pocos meses trabajando?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Se paga proporcional a los días trabajados en el semestre, sin un mínimo de tiempo."}}, {"@type": "Question", "name": "¿La prima tiene descuentos de salud y pensión?", "acceptedAnswer": {"@type": "Answer", "text": "No. La prima de servicios no es salario, así que no se le descuentan aportes a seguridad social."}}, {"@type": "Question", "name": "¿Quién no recibe prima?", "acceptedAnswer": {"@type": "Answer", "text": "Los trabajadores con salario integral y quienes tienen contrato de prestación de servicios, porque este último no es un contrato laboral."}}]}</script>
+</head>
+<body>
+<header class="cabecera">
+  <div class="contenedor">
+    <a class="logo" href="../"><span class="logo-marca">NF</span> Nómina Fácil</a>
+    <nav class="nav" aria-label="Principal"><a href="../liquidacion/">Liquidación</a><a href="../prima/" aria-current=page>Prima</a><a href="../cesantias/">Cesantías</a><a href="../horas-extra/">Horas extra</a><a href="../vacaciones/">Vacaciones</a></nav>
+  </div>
+</header>
+<main>
+
+<section class="heroe" style="padding-bottom:16px">
+  <div class="contenedor">
+    <span class="etiqueta">Valores legales 2026</span>
+    <h1>Calculadora de prima de servicios</h1>
+    <p class="bajada">Calcula cuánto te deben pagar de prima en junio o en diciembre, aunque no hayas trabajado el semestre completo.</p>
+  </div>
+</section>
+<div class="contenedor">
+  <div class="calc">
+    <form class="panel" id="form-prima" novalidate>
+      <h2 id="formulario">Tus datos</h2>
+      
+      <fieldset><legend>Salario</legend>
+        <div class="fila">
+          <div class="campo"><label for="salario">Salario básico mensual</label><input id="salario" inputmode="numeric" data-dinero placeholder="1.750.905" required></div>
+          <div class="campo"><label for="variable">Promedio mensual variable</label><input id="variable" inputmode="numeric" data-dinero placeholder="0"><span class="ayuda">Horas extra, recargos o comisiones habituales.</span></div>
+        </div>
+        <div class="campo"><label for="auxilio">Auxilio de transporte</label>
+          <select id="auxilio"><option value="auto">Automático (hasta 2 salarios mínimos)</option><option value="si">Sí lo recibo</option><option value="no">No lo recibo</option></select></div></fieldset>
+      <fieldset><legend>Periodo</legend>
+        <div class="campo"><label for="semestre">Semestre</label>
+          <select id="semestre"><option value="2026-2">Segundo semestre 2026 (pago en diciembre)</option><option value="2026-1">Primer semestre 2026 (pago en junio)</option></select></div>
+        <div class="fila">
+          <div class="campo"><label for="fechaIngreso">Fecha de ingreso (opcional)</label><input type="date" id="fechaIngreso"><span class="ayuda">Solo si entraste durante el semestre.</span></div>
+          <div class="campo"><label for="fechaCorte">Fecha de corte (opcional)</label><input type="date" id="fechaCorte"><span class="ayuda">Si saliste antes de terminar el semestre.</span></div>
+        </div>
+      </fieldset>
+      <button class="boton" type="submit" style="width:100%">Calcular prima</button>
+    </form>
+    <section class="panel resultado" aria-live="polite">
+      <h2>Resultado</h2>
+      <div id="resultado"><p class="vacio">Completa los datos y pulsa <strong>Calcular prima</strong>.</p></div>
+    </section>
+  </div>
+  <div class="espacio-anuncio" aria-hidden="true"></div>
+  <article class="articulo estrecho" style="margin-left:auto;margin-right:auto">
+    <p class="actualizado">Actualizado el 5 de diciembre de 2026 · Valores de 2026</p>
+    <h2>Qué es la prima de servicios y cuándo se paga</h2>
+    <p>La prima de servicios es una prestación social que el empleador paga a sus trabajadores: equivale a un mes de salario por año, dividido en dos pagos. El primero se paga a más tardar el 30 de junio y el segundo a más tardar el 20 de diciembre (artículo 306 del Código Sustantivo del Trabajo).</p>
+    <p>Tienen derecho todos los trabajadores con contrato laboral, incluidas las empleadas del servicio doméstico, sin importar cuánto tiempo hayan trabajado: si fue menos del semestre, se paga en proporción a los días.</p>
+    <h3>Fórmula</h3>
+    <div class="formula">Prima = (salario + auxilio de transporte) × días trabajados en el semestre ÷ 360</div>
+    <p>El auxilio de transporte se suma solo si ganas hasta dos salarios mínimos ($3.501.810 en 2026). Si tu salario varía cada mes, se usa el promedio del semestre.</p>
+    <h3>Ejemplo</h3>
+    <p>Con salario mínimo y el semestre completo: (1.750.905 + 249.095) × 180 ÷ 360 = <strong>$1.000.000</strong>. Si entraste el 1 de octubre, trabajaste 90 días y la prima es de $500.000.</p>
+    <h3>Preguntas frecuentes</h3>
+    <details><summary>¿Cuándo deben pagarme la prima de diciembre?</summary><p>A más tardar el 20 de diciembre. La de mitad de año se paga a más tardar el 30 de junio.</p></details><details><summary>¿Me pagan prima si llevo pocos meses trabajando?</summary><p>Sí. Se paga proporcional a los días trabajados en el semestre, sin un mínimo de tiempo.</p></details><details><summary>¿La prima tiene descuentos de salud y pensión?</summary><p>No. La prima de servicios no es salario, así que no se le descuentan aportes a seguridad social.</p></details><details><summary>¿Quién no recibe prima?</summary><p>Los trabajadores con salario integral y quienes tienen contrato de prestación de servicios, porque este último no es un contrato laboral.</p></details>
+    <p style="margin-top:24px"><a href="../liquidacion/">¿Terminó tu contrato? Calcula la liquidación completa →</a></p>
+  </article>
+</div>
+
+</main>
+<footer class="pie">
+  <div class="contenedor">
+    <div>© 2026 Nómina Fácil · Calculadoras laborales para Colombia.<br>Resultados orientativos; no constituyen asesoría legal.</div>
+    <nav aria-label="Legal">
+      <a href="../valores-laborales-2026/">Valores 2026</a>
+      <a href="../sobre/">Sobre nosotros</a>
+      <a href="../contacto/">Contacto</a>
+      <a href="../privacidad/">Privacidad</a>
+      <a href="../terminos/">Términos de uso</a>
+    </nav>
+  </div>
+</footer>
+<script src="../js/config.js"></script>
+<script src="../js/liquidacion.js"></script>
+<script src="../js/calculos.js"></script>
+<script src="../js/app-calculos.js"></script>
+</body>
+</html>

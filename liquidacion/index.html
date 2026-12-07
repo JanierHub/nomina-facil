@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadora de liquidación laboral 2026 Colombia · Gratis</title>
+<meta name="description" content="Calcula tu liquidación de contrato en Colombia: cesantías, intereses, prima, vacaciones e indemnización con salario mínimo 2026 ($1.750.905). Gratis y sin registro.">
+<link rel="canonical" href="https://nomina-facil.vercel.app/liquidacion/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Calculadora de liquidación laboral 2026 Colombia · Gratis">
+<meta property="og:description" content="Calcula tu liquidación de contrato en Colombia: cesantías, intereses, prima, vacaciones e indemnización con salario mínimo 2026 ($1.750.905). Gratis y sin registro.">
+<meta property="og:url" content="https://nomina-facil.vercel.app/liquidacion/">
+<meta property="og:locale" content="es_CO">
+<meta name="theme-color" content="#0f5c4a">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/styles.css">
+<!-- Cuando AdSense apruebe el sitio, pega aquí su etiqueta <script async src="https://pagead2.googlesyndication.com/..."> -->
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Me deben pagar liquidación si renuncio?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Al terminar el contrato, por cualquier motivo, el empleador debe pagar el salario pendiente, las cesantías y sus intereses, la prima proporcional y las vacaciones no disfrutadas. Lo único que no recibes al renunciar es la indemnización, que solo procede cuando el empleador termina el contrato sin justa causa."}}, {"@type": "Question", "name": "¿El auxilio de transporte se incluye en la liquidación?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, para quienes ganan hasta dos salarios mínimos: se suma a la base de las cesantías, sus intereses y la prima. No se incluye en las vacaciones ni en la indemnización."}}, {"@type": "Question", "name": "¿En cuánto tiempo deben pagarme la liquidación?", "acceptedAnswer": {"@type": "Answer", "text": "La ley exige pagarla al terminar el contrato. Si el empleador se demora sin justificación, el artículo 65 del Código Sustantivo del Trabajo prevé una indemnización moratoria a favor del trabajador."}}, {"@type": "Question", "name": "¿Por qué el total puede ser distinto al que me entrega la empresa?", "acceptedAnswer": {"@type": "Answer", "text": "Pueden influir pagos variables (horas extra, comisiones), periodos de cesantías o prima que ya te pagaron, vacaciones tomadas o descuentos autorizados por ti. Usa los ajustes avanzados de la calculadora para reflejar tu caso y, si la diferencia persiste, pide a la empresa el detalle de cada concepto."}}, {"@type": "Question", "name": "¿Se descuenta salud y pensión de la liquidación?", "acceptedAnswer": {"@type": "Answer", "text": "Solo del salario pendiente del último periodo. Las cesantías, sus intereses, la prima, las vacaciones compensadas y la indemnización no tienen descuentos de seguridad social."}}]}</script>
+</head>
+<body>
+<header class="cabecera">
+  <div class="contenedor">
+    <a class="logo" href="../"><span class="logo-marca">NF</span> Nómina Fácil</a>
+    <nav class="nav" aria-label="Principal"><a href="../liquidacion/" aria-current=page>Liquidación</a><a href="../prima/">Prima</a><a href="../cesantias/">Cesantías</a><a href="../horas-extra/">Horas extra</a><a href="../vacaciones/">Vacaciones</a></nav>
+  </div>
+</header>
+<main>
+
+<section class="heroe" style="padding-bottom:16px">
+  <div class="contenedor">
+    <span class="etiqueta">Valores legales 2026</span>
+    <h1>Calculadora de liquidación laboral</h1>
+    <p class="bajada">Ingresa los datos de tu contrato y obtén el detalle de lo que te deben pagar. El cálculo se hace en tu navegador: no guardamos ni enviamos tu información.</p>
+  </div>
+</section>
+<div class="contenedor">
+  <div class="calc">
+    <form class="panel" id="form-liquidacion" novalidate>
+      <h2 id="formulario">Datos del contrato</h2>
+      <fieldset>
+        <legend>Fechas</legend>
+        <div class="fila">
+          <div class="campo"><label for="fechaIngreso">Fecha de ingreso</label><input type="date" id="fechaIngreso" required></div>
+          <div class="campo"><label for="fechaRetiro">Fecha de retiro</label><input type="date" id="fechaRetiro" required><span class="ayuda">Último día trabajado.</span></div>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Salario</legend>
+        <div class="fila">
+          <div class="campo"><label for="salario">Salario básico mensual</label><input id="salario" inputmode="numeric" data-dinero placeholder="1.750.905" required></div>
+          <div class="campo"><label for="variable">Promedio mensual variable</label><input id="variable" inputmode="numeric" data-dinero placeholder="0"><span class="ayuda">Horas extra, recargos o comisiones habituales. Déjalo en 0 si no aplica.</span></div>
+        </div>
+        <div class="fila">
+          <div class="campo"><label for="auxilio">Auxilio de transporte</label>
+            <select id="auxilio"><option value="auto">Automático (hasta 2 salarios mínimos)</option><option value="si">Sí lo recibía</option><option value="no">No lo recibía</option></select></div>
+          <div class="campo" style="align-self:center"><label class="check"><input type="checkbox" id="integral"> Salario integral</label></div>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Terminación</legend>
+        <div class="fila">
+          <div class="campo"><label for="tipoContrato">Tipo de contrato</label>
+            <select id="tipoContrato"><option value="indefinido">Término indefinido</option><option value="fijo">Término fijo</option><option value="obra">Obra o labor</option></select></div>
+          <div class="campo"><label for="motivo">Motivo de terminación</label>
+            <select id="motivo"><option value="renuncia">Renuncia del trabajador</option><option value="sin_justa_causa">Despido sin justa causa</option><option value="justa_causa">Despido con justa causa</option><option value="vencimiento">Vencimiento del plazo o fin de la obra</option></select></div>
+        </div>
+        <div class="campo oculto" id="campo-fin"><label for="fechaFin" id="label-fin">Fecha de terminación pactada</label><input type="date" id="fechaFin"><span class="ayuda">Se usa para calcular la indemnización si te despiden antes de esa fecha.</span></div>
+        <p class="ayuda oculto" id="aviso-justa" style="font-size:.85rem;color:var(--gris)">Con justa causa no hay indemnización, pero sí debes recibir salario pendiente, prestaciones y vacaciones.</p>
+      </fieldset>
+      <fieldset>
+        <legend>Pendientes</legend>
+        <div class="fila">
+          <div class="campo"><label for="diasPendientes">Días de salario sin pagar</label><input type="number" id="diasPendientes" min="0" max="30" value="0"><span class="ayuda">Días del último mes que aún no te han pagado.</span></div>
+          <div class="campo"><label for="vacTomadas">Días de vacaciones ya tomados</label><input type="number" id="vacTomadas" min="0" value="0"><span class="ayuda">En todo el contrato (disfrutados o pagados).</span></div>
+        </div>
+        <details>
+          <summary>Ajustes avanzados</summary>
+          <p class="ayuda" style="font-size:.85rem;color:var(--gris)">Por defecto, las cesantías se cuentan desde el 1 de enero y la prima desde el inicio del semestre, porque se supone que los periodos anteriores ya se pagaron o consignaron. Cámbialo si no fue así.</p>
+          <div class="fila">
+            <div class="campo"><label for="inicioCesantias">Cesantías pendientes desde</label><input type="date" id="inicioCesantias"></div>
+            <div class="campo"><label for="inicioPrima">Prima pendiente desde</label><input type="date" id="inicioPrima"></div>
+          </div>
+        </details>
+      </fieldset>
+      <button class="boton" type="submit" style="width:100%">Calcular liquidación</button>
+    </form>
+    <section class="panel resultado" aria-live="polite">
+      <h2>Resultado</h2>
+      <div id="resultado"><p class="vacio">Completa los datos y pulsa <strong>Calcular liquidación</strong>.</p></div>
+    </section>
+  </div>
+
+  <div class="espacio-anuncio" aria-hidden="true"></div>
+
+  <article class="articulo estrecho" style="margin-left:auto;margin-right:auto">
+    <h2 style="margin-top:0">Cómo se calcula la liquidación de un contrato de trabajo en Colombia</h2>
+    <p class="actualizado">Actualizado el 5 de diciembre de 2026 · Valores de 2026</p>
+    <p>Cuando un contrato laboral termina, el empleador debe pagar todo lo que se le debe al trabajador hasta ese día. A ese pago se le llama <strong>liquidación</strong>. Lo que incluye no depende de quién decidió terminar el contrato, salvo la indemnización, que solo aparece en un despido sin justa causa.</p>
+
+    <h3>Antes de calcular: dos reglas que usa la ley</h3>
+    <p><strong>1. Los meses tienen 30 días y el año 360.</strong> Así, un año completo de trabajo son 360 días, y un mes de 31 días o un febrero completo cuentan como 30.</p>
+    <p><strong>2. El auxilio de transporte solo entra en algunas prestaciones.</strong> Para quien gana hasta dos salarios mínimos (en 2026, hasta $3.501.810), el auxilio de $249.095 se suma a la base de las cesantías, sus intereses y la prima. No se suma para vacaciones ni para la indemnización.</p>
+
+    <h3>Las fórmulas</h3>
+    <table>
+      <thead><tr><th>Concepto</th><th>Fórmula</th></tr></thead>
+      <tbody>
+        <tr><td>Salario pendiente</td><td>Salario ÷ 30 × días sin pagar</td></tr>
+        <tr><td>Cesantías</td><td>(Salario + auxilio) × días del año trabajados ÷ 360</td></tr>
+        <tr><td>Intereses sobre cesantías</td><td>Cesantías × días × 12 % ÷ 360</td></tr>
+        <tr><td>Prima de servicios</td><td>(Salario + auxilio) × días del semestre trabajados ÷ 360</td></tr>
+        <tr><td>Vacaciones</td><td>Salario ÷ 30 × días pendientes (se ganan 15 días hábiles por año)</td></tr>
+      </tbody>
+    </table>
+
+    <h3>Ejemplo con salario mínimo 2026</h3>
+    <p>Una persona entra el 1 de enero de 2026, gana el mínimo ($1.750.905), recibe auxilio de transporte y renuncia el 30 de junio de 2026, con el salario de junio ya pagado y sin haber tomado vacaciones. Trabajó 180 días.</p>
+    <div class="formula">Base de prestaciones = 1.750.905 + 249.095 = 2.000.000<br>
+Cesantías = 2.000.000 × 180 ÷ 360 = 1.000.000<br>
+Intereses = 1.000.000 × 180 × 12 % ÷ 360 = 60.000<br>
+Prima = 2.000.000 × 180 ÷ 360 = 1.000.000<br>
+Vacaciones = 1.750.905 ÷ 30 × 7,5 = 437.726<br>
+Total = 2.497.726</div>
+
+    <h3>Indemnización por despido sin justa causa</h3>
+    <p>Si el empleador termina el contrato sin una de las justas causas del artículo 62 del Código Sustantivo del Trabajo, además de la liquidación debe pagar una indemnización (artículo 64):</p>
+    <table>
+      <thead><tr><th>Contrato</th><th>Indemnización</th></tr></thead>
+      <tbody>
+        <tr><td>Indefinido, salario menor a 10 mínimos (menos de $17.509.050)</td><td>30 días de salario por el primer año y 20 días por cada año adicional, proporcional a las fracciones.</td></tr>
+        <tr><td>Indefinido, salario de 10 mínimos o más</td><td>20 días por el primer año y 15 días por cada año adicional, proporcional.</td></tr>
+        <tr><td>Término fijo</td><td>Los salarios del tiempo que faltaba para cumplir el plazo pactado.</td></tr>
+        <tr><td>Obra o labor</td><td>Los salarios del tiempo que faltaba para terminar la obra, nunca menos de 15 días.</td></tr>
+      </tbody>
+    </table>
+    <p>La calculadora no aplica el régimen de transición para trabajadores con más de 10 años de antigüedad al 27 de diciembre de 2002 ni las protecciones especiales (fuero de maternidad, salud o sindical). En esos casos consulta a un abogado laboral.</p>
+
+    <h3>Preguntas frecuentes</h3>
+    <details><summary>¿Me deben pagar liquidación si renuncio?</summary><p>Sí. Al terminar el contrato, por cualquier motivo, el empleador debe pagar el salario pendiente, las cesantías y sus intereses, la prima proporcional y las vacaciones no disfrutadas. Lo único que no recibes al renunciar es la indemnización, que solo procede cuando el empleador termina el contrato sin justa causa.</p></details><details><summary>¿El auxilio de transporte se incluye en la liquidación?</summary><p>Sí, para quienes ganan hasta dos salarios mínimos: se suma a la base de las cesantías, sus intereses y la prima. No se incluye en las vacaciones ni en la indemnización.</p></details><details><summary>¿En cuánto tiempo deben pagarme la liquidación?</summary><p>La ley exige pagarla al terminar el contrato. Si el empleador se demora sin justificación, el artículo 65 del Código Sustantivo del Trabajo prevé una indemnización moratoria a favor del trabajador.</p></details><details><summary>¿Por qué el total puede ser distinto al que me entrega la empresa?</summary><p>Pueden influir pagos variables (horas extra, comisiones), periodos de cesantías o prima que ya te pagaron, vacaciones tomadas o descuentos autorizados por ti. Usa los ajustes avanzados de la calculadora para reflejar tu caso y, si la diferencia persiste, pide a la empresa el detalle de cada concepto.</p></details><details><summary>¿Se descuenta salud y pensión de la liquidación?</summary><p>Solo del salario pendiente del último periodo. Las cesantías, sus intereses, la prima, las vacaciones compensadas y la indemnización no tienen descuentos de seguridad social.</p></details>
+
+    <p class="nota-legal">Fuentes: Código Sustantivo del Trabajo (arts. 64, 186, 249 y 306), Ley 52 de 1975, Ley 2466 de 2025, Decretos 1469 y 1470 de 2025. Este contenido es informativo y no reemplaza la asesoría profesional.</p>
+  </article>
+</div>
+
+</main>
+<footer class="pie">
+  <div class="contenedor">
+    <div>© 2026 Nómina Fácil · Calculadoras laborales para Colombia.<br>Resultados orientativos; no constituyen asesoría legal.</div>
+    <nav aria-label="Legal">
+      <a href="../valores-laborales-2026/">Valores 2026</a>
+      <a href="../sobre/">Sobre nosotros</a>
+      <a href="../contacto/">Contacto</a>
+      <a href="../privacidad/">Privacidad</a>
+      <a href="../terminos/">Términos de uso</a>
+    </nav>
+  </div>
+</footer>
+<script src="../js/config.js"></script>
+<script src="../js/liquidacion.js"></script>
+<script src="../js/app-liquidacion.js"></script>
+</body>
+</html>

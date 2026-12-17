@@ -1,3 +1,5 @@
+![Nomina Facil](https://raw.githubusercontent.com/JanierHub/JanierHub/main/assets/nomina-facil.svg)
+
 # Nómina Fácil
 
 Calculadoras laborales gratuitas para Colombia. Sitio estático (HTML + CSS + JavaScript), sin registro y sin backend: todos los cálculos se hacen en el navegador del visitante.
